@@ -6,7 +6,6 @@ startup
 {
     Assembly.Load(File.ReadAllBytes("Components/uhara10")).CreateInstance("Main");
 
-    // i don't actually think this works LOL
     if (timer.CurrentTimingMethod == TimingMethod.RealTime)
     {
         var answer = MessageBox.Show(
